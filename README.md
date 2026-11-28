@@ -7,7 +7,7 @@ Blueprint Architect is a portable AI skill designed to help developers create st
 
 ### Method 1: Download ZIP (Recommended)
 
-1. Open the [Blueprint Architect GitHub Repository](https://github.com/YOUR_USERNAME/blueprint-architect).
+1. Open the [Blueprint Architect GitHub Repository](https://github.com/SpandanDas982/blueprint-architect).
 2. Click the green **Code** button.
 3. Select **Download ZIP**.
 4. Extract the downloaded ZIP file.
@@ -20,7 +20,7 @@ Blueprint Architect is a portable AI skill designed to help developers create st
 If you have Git installed, open a terminal and run:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/blueprint-architect.git
+git clone https://github.com/SpandanDas982/blueprint-architect.git
 ```
 
 Navigate into the downloaded folder:
@@ -36,5 +36,3 @@ You can now use the skill files with a compatible AI coding agent.
 Blueprint Architect uses a portable `SKILL.md` format. It is intended for AI coding environments that support custom skills or reusable instruction packages.
 
 Installation steps may differ between platforms. Simply downloading the repository does not automatically install the skill into ChatGPT or another AI tool.
-
-**Note:** Replace `YOUR_USERNAME` in the repository links and commands with your GitHub username.
